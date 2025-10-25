@@ -1,0 +1,23 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Персональные">
+
+        <EditTextPreference
+            app:key="@string/pref_key_name"
+            app:title="Имя игрока"
+            app:icon="@drawable/ic_person"
+            app:summary="Отображается в таблице рекордов"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Геймплей">
+
+        <SwitchPreferenceCompat
+            app:key="@string/pref_key_sounds"
+            app:icon="@drawable/ic_sound"
+            app:title="Звуки игры" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

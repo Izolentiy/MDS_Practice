@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="game_text">#FFFFFF</color>
+    <color name="cheese">#FFE100</color>
+    <color name="cat">#FFAA00</color>
+    <color name="mouse">#9D999B</color>
+</resources>
